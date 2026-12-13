@@ -31,7 +31,7 @@
     "tailwindcss": "^4.0.0",
     "uhuu-components": "0.5.11",
     "vite": "^8.0.16",
-    "vite-plugin-uhuu": "^1.0.4"
+    "vite-plugin-uhuu": "^2.0.0"
   },
   "dependencies": {
     "tar": "^7.5.3",

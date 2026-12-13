@@ -25,6 +25,6 @@
     "tailwindcss": "^4.0.0",
     "vite": "^8.0.16",
     "vite-plugin-mkcert": "^1.17.6",
-    "vite-plugin-uhuu": "^1.0.4"
+    "vite-plugin-uhuu": "^2.0.0"
   }
 }
