@@ -6,9 +6,6 @@
   "scripts": {
     "dev:all": "lerna run dev",
     "dev": "lerna run dev --scope",
-    "dev:secure": "lerna run dev:secure --scope",
-    "uhuu:all": "lerna run uhuu",
-    "uhuu": "lerna run uhuu --scope",
     "build:all": "lerna run build:all",
     "build": "lerna run build --scope"
   },
@@ -19,7 +16,6 @@
     "@types/react": "^19.2.16",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^6.0.2",
-    "concurrently": "^7.2.1",
     "currency.js": "^2.0.4",
     "dayjs": "^1.11.2",
     "i18next": "^21.8.10",

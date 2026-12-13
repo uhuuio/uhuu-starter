@@ -8,10 +8,8 @@ npm create uhuu-starter@latest -- --example direct-mail
 
 *Run Example with SSL*
 ```bash
-# Watch changes and build uhuu.zip
-npm run uhuu
-# Run dev server with HTTPS
-npm run dev:secure
+# Dev server over HTTPS with hot reload (connect the Uhuu Editor to its URL)
+npm run dev
 # Build project and create uhuu.zip
 npm run build
 ```

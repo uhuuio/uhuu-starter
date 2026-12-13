@@ -19,7 +19,7 @@ npm install
 npm run dev
 ```
 
-*Run with SSL:* `npm run dev:secure`  
+`npm run dev` serves over HTTPS, so the Uhuu Editor can connect to it.  
 *Build:* `npm run build`
 
 ## Reference

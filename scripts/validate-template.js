@@ -88,7 +88,7 @@ function validateTemplate(templatePath) {
       }
 
       // Check for required scripts
-      const requiredScripts = ['dev', 'build', 'uhuu'];
+      const requiredScripts = ['dev', 'build'];
       for (const script of requiredScripts) {
         if (!packageJson.scripts?.[script]) {
           warnings.push(`Missing script: ${script}`);

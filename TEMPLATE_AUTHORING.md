@@ -12,11 +12,11 @@ cd my-template
 # Install dependencies
 npm install
 
-# Run in development mode
+# Run the dev server (HTTPS, hot reload). Connect the Uhuu Editor to its URL.
 npm run dev
 
-# Run in Uhuu integration mode
-npm run uhuu
+# Build and package as dist/uhuu.zip
+npm run build
 ```
 
 ## Required Files
@@ -159,11 +159,11 @@ Before deploying a template, verify:
 
 - `npm run build` completes without errors.
 - `npm run dev` works with sample data.
-- `npm run uhuu` runs without console errors.
+- The template runs in the Uhuu Editor (connected to `npm run dev`) without console errors.
 - Pages have correct margins and bleed.
 - Flow pages create continuation pages when sample content is long.
 - Page numbers and totals are correct after flow expansion.
-- Editable fields work in Uhuu mode.
+- Editable fields work in the Uhuu Editor.
 - Payload updates are reflected in preview.
 
 ## Common Patterns

@@ -31,9 +31,6 @@ npm install
 # Start a specific template in development mode
 npm run dev [template-name]
 
-# Start a specific template in Uhuu integration mode
-npm run uhuu [template-name]
-
 # Build a specific template for production
 npm run build [template-name]
 ```
@@ -44,17 +41,13 @@ npm run build [template-name]
 # Run the basic-paged template in development mode
 npm run dev basic-paged
 
-# Run the basic-paged template in Uhuu integration mode
-npm run uhuu basic-paged
-
 # Build the basic-paged template for production
 npm run build basic-paged
 ```
 
 ### Notes
 
-- **Development Mode**: Launches the selected template with hot-reloading enabled for quick iteration.
-- **Uhuu Mode**: Prepares the template for use with the Uhuu Editor.
-- **Build**: Compiles the selected template into a production-ready format.
+- **Development Mode**: Launches the selected template over HTTPS with hot-reloading. To work in the Uhuu Editor, connect it to the dev server URL (for example `https://localhost:5173`).
+- **Build**: Compiles the selected template and packages it as `dist/uhuu.zip` for upload.
 
 Explore the examples to get started with building Uhuu templates!
